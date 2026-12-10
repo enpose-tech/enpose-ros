@@ -2,8 +2,8 @@
 Changelog for package enpose_tracking
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.3.0 (2026-12-10)
+------------------
 * Updated Enpose API to 0.3.0
 * Contributors: Konstantin Schauwecker
 
